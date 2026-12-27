@@ -1,1 +1,1 @@
-# Publisher ID is not configured yet.
+google.com, pub-1480113512070090, DIRECT, f08c47fec0942fa0
